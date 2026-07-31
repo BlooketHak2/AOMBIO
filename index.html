@@ -277,6 +277,53 @@
   }
   .qr-row span{font-size:11px;color:var(--text-dim);letter-spacing:.03em;}
 
+  .btn-owner{
+    flex-direction:column;
+    align-items:stretch;
+    padding:0;
+    overflow:hidden;
+    text-align:left;
+  }
+  .btn-owner:hover{border-color:rgba(255,255,255,.25);}
+  .owner-banner{
+    width:100%;
+    height:64px;
+    display:block;
+    background:#000;
+  }
+  .owner-row{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:0 14px 12px;
+    margin-top:-22px;
+  }
+  .owner-avatar{
+    width:48px;
+    height:48px;
+    border-radius:50%;
+    border:3px solid #171314;
+    object-fit:cover;
+    background:#171314;
+    flex-shrink:0;
+  }
+  .owner-meta{min-width:0;}
+  .owner-name{
+    font-size:14.5px;
+    font-weight:700;
+    color:var(--text);
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+  .owner-role{
+    font-size:10.5px;
+    letter-spacing:.12em;
+    color:var(--accent);
+    font-weight:700;
+    text-transform:uppercase;
+    margin-top:2px;
+  }
 
   .btn-staff{
     justify-content:center;
@@ -408,6 +455,10 @@
     .btn-discord svg{width:24px;height:24px;}
     .qr-row img{width:60px;height:60px;}
     .qr-row span{font-size:12px;}
+    .owner-banner{height:78px;}
+    .owner-avatar{width:56px;height:56px;}
+    .owner-name{font-size:16px;}
+    .owner-role{font-size:11.5px;}
     .footer{font-size:12.5px;margin-top:26px;}
   }
   @media (min-width:900px) and (min-height:760px){
@@ -482,6 +533,17 @@
       <img src="https://api.qrserver.com/v1/create-qr-code/?size=140x140&data=https%3A%2F%2Fdiscord.gg%2FmBpMNeFwBA" alt="QR code to join the AOM Discord" width="52" height="52" loading="lazy">
       <span>or scan to join</span>
     </div>
+
+    <a class="btn btn-owner" href="https://discord.com/users/1492797720606543932" target="_blank" rel="noopener noreferrer">
+      <div class="owner-banner"></div>
+      <div class="owner-row">
+        <img class="owner-avatar" src="https://cdn.discordapp.com/avatars/1492797720606543932/ca01264ae9dbde5d727c38291ad6e3e8.webp?size=256" alt="">
+        <div class="owner-meta">
+          <div class="owner-name">dracoon120fps</div>
+          <div class="owner-role">Owner</div>
+        </div>
+      </div>
+    </a>
 
     <button class="btn btn-staff" id="view-staff-btn" type="button">
       <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 2.5-5 6-5s6 2 6 5"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 20c.2-2 1.7-3.6 4-3.9"/></svg>
